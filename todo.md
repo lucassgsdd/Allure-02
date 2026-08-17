@@ -1,0 +1,26 @@
+- [x] Guardar cópias das imagens hero originais fora do repositório de trabalho.
+- [x] Enviar as imagens hero ao armazenamento gerenciado do projeto.
+- [x] Confirmar que as imagens acima do limite não eram referenciadas pela página.
+- [x] Remover cópias locais acima do limite e artefatos de compilação regeneráveis.
+- [x] Compilar e conferir a prévia após a limpeza.
+- [ ] Salvar um checkpoint.
+- [x] Liberar o host seguro da prévia na configuração do Vite.
+- [x] Confirmar o carregamento da prévia na interface.
+- [x] Ajustar identidade e ações do cabeçalho.
+- [x] Destacar o aviso de maioridade na seção hero.
+- [x] Atualizar os textos institucionais e de serviços solicitados.
+- [x] Configurar os links externos de Instagram e WhatsApp.
+- [x] Validar a prévia atualizada.
+- [ ] Salvar o checkpoint revisado.
+- [x] Alterar o título do item 04 para Suporte Jurídico.
+- [x] Confirmar as plataformas do item 01 e a animação do aviso 18+.
+- [x] Validar a prévia atualizada.
+- [ ] Salvar a revisão.
+- [x] Intensificar a animação e o destaque visual do aviso 18+.
+- [x] Validar a nova pulsação na prévia.
+- [ ] Salvar a revisão com o aviso reforçado.
+- [x] Verificar e preparar a dependência Framer Motion.
+- [x] Refatorar a página em componentes animáveis.
+- [x] Aplicar entradas premium, scroll reveal e cascata de serviços.
+- [x] Validar animações, prévia e compilação.
+- [ ] Salvar a versão animada.
